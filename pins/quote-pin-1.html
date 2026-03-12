@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Pin - Quote</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        
+        .pin {
+            width: 1000px;
+            height: 1500px;
+            background: #1a365d;
+            position: relative;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 100px;
+        }
+        
+        .quote-mark {
+            font-size: 200px;
+            color: rgba(246, 224, 94, 0.3);
+            position: absolute;
+            top: 50px;
+            left: 80px;
+            line-height: 1;
+        }
+        
+        .quote {
+            color: #fff;
+            font-size: 56px;
+            line-height: 1.4;
+            text-align: center;
+            margin-bottom: 60px;
+            z-index: 1;
+        }
+        
+        .author {
+            color: #f6e05e;
+            font-size: 32px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .context {
+            color: rgba(255,255,255,0.7);
+            font-size: 24px;
+            text-align: center;
+        }
+        
+        .footer {
+            position: absolute;
+            bottom: 80px;
+            left: 0;
+            right: 0;
+            text-align: center;
+        }
+        
+        .brand {
+            color: #f6e05e;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        .tagline {
+            color: rgba(255,255,255,0.7);
+            font-size: 22px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="pin">
+        <div class="quote-mark">"</div>
+        
+        <div class="quote">
+            He actually asks to check off his boxes now. We went from 45 minutes of yelling to 20 minutes of calm.
+        </div>
+        
+        <div class="author">— Sarah, mom of 6-year-old with ADHD</div>
+        
+        <div class="context">After 3 weeks using the Morning Routine System</div>
+        
+        <div class="footer">
+            <div class="brand">Focused Family</div>
+            <div class="tagline">Science-based tools for ADHD parents</div>
+        </div>
+    </div>
+</body>
+</html>

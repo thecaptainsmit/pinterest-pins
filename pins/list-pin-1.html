@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Pin - List Format</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        
+        /* Pinterest Pin: 1000x1500 */
+        .pin {
+            width: 1000px;
+            height: 1500px;
+            background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
+            position: relative;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        /* Header */
+        .header {
+            padding: 60px 80px 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            color: #f6e05e;
+            font-size: 72px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            color: #fff;
+            font-size: 32px;
+            opacity: 0.9;
+        }
+        
+        /* List Items */
+        .list-container {
+            padding: 0 80px;
+        }
+        
+        .list-item {
+            background: #fff;
+            border-radius: 20px;
+            padding: 35px 40px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        .number {
+            width: 70px;
+            height: 70px;
+            background: #f6e05e;
+            color: #1a365d;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 800;
+            margin-right: 30px;
+            flex-shrink: 0;
+        }
+        
+        .text {
+            flex: 1;
+        }
+        
+        .text h3 {
+            color: #1a365d;
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+        
+        .text p {
+            color: #666;
+            font-size: 24px;
+        }
+        
+        /* Footer */
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 40px 80px;
+            background: rgba(0,0,0,0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .brand {
+            color: #f6e05e;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        .cta {
+            background: #f6e05e;
+            color: #1a365d;
+            padding: 20px 40px;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: 700;
+        }
+        
+        /* Decorative elements */
+        .decoration {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(246, 224, 94, 0.1);
+        }
+        
+        .dec-1 { top: -100px; right: -100px; }
+        .dec-2 { bottom: 200px; left: -150px; width: 400px; height: 400px; }
+    </style>
+</head>
+<body>
+    <div class="pin">
+        <div class="decoration dec-1"></div>
+        <div class="decoration dec-2"></div>
+        
+        <div class="header">
+            <h1>5 Morning Routine Tips for ADHD Kids</h1>
+            <p>That actually work (backed by research)</p>
+        </div>
+        
+        <div class="list-container">
+            <div class="list-item">
+                <div class="number">1</div>
+                <div class="text">
+                    <h3>Chunk into 6 micro-steps</h3>
+                    <p>Not 15. ADHD brains get overwhelmed.</p>
+                </div>
+            </div>
+            
+            <div class="list-item">
+                <div class="number">2</div>
+                <div class="text">
+                    <h3>Use "First-Then" language</h3>
+                    <p>"First shoes, then park." No negotiations.</p>
+                </div>
+            </div>
+            
+            <div class="list-item">
+                <div class="number">3</div>
+                <div class="text">
+                    <h3>Visual checkboxes</h3>
+                    <p>Instant dopamine hits for each completion.</p>
+                </div>
+            </div>
+            
+            <div class="list-item">
+                <div class="number">4</div>
+                <div class="text">
+                    <h3>Same spot every day</3h>
+                    <p>Predictability reduces anxiety.</p>
+                </div>
+            </div>
+            
+            <div class="list-item">
+                <div class="number">5</div>
+                <div class="text">
+                    <h3>Celebrate small wins</h3>
+                    <p>Streak trackers build momentum.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="brand">Focused Family</div>
+            <div class="cta">Get the Free Toolkit →</div>
+        </div>
+    </div>
+</body>
+</html>
